@@ -1,6 +1,6 @@
 # Information Retrieval Systems
 
-An end-to-end Python information retrieval engine implementing **Block-Sort-Based Indexing (BSBI)** with variable-byte gap compression, a **noisy-channel query spell corrector**, **BM25F / smallest-window proximity ranking**, and a learning-to-rank (XGBoost) layer—wired together behind a unified `SearchPipeline` and Streamlit UI.
+An end-to-end Python information retrieval engine implementing **Block-Sort-Based Indexing (BSBI)** with variable-byte gap compression, a **noisy-channel query spell corrector**, **BM25F / smallest-window proximity ranking**, and a learning-to-rank (XGBoost) layer.
 
 ---
 
